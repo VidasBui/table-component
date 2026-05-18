@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+example-app/
+example-app/node_modules/
+
+# Build outputs
+dist/
+example-app/dist/
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Vite
+*.local
+
+# Package files
+*.tgz
+
+# Misc
+*.log

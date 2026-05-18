@@ -1,0 +1,96 @@
+/*
+ * react-table-lib — design tokens
+ * ─────────────────────────────────────────────────────────────────────────────
+ * All visual values used by the library are defined here as CSS custom
+ * properties.  Override any token on :root (or a narrower ancestor) to retheme
+ * the whole library without touching component code or class names.
+ *
+ * Dark-mode usage:
+ *   • Explicit:  add data-rtl-theme="dark" to <html> or any ancestor element
+ *   • Automatic: relies on @media (prefers-color-scheme: dark)
+ *   • Override:  add data-rtl-theme="light" to suppress auto-dark on a subtree
+ */
+
+/* ── Light theme (default) ───────────────────────────────────────────────── */
+:root {
+  /* Surfaces */
+  --rtl-color-bg-header:        #ffffff; /* header cell bg (sticky + non-sticky) */
+  --rtl-color-bg-row-hover:     #f8f9fa; /* clickable row hover background       */
+  --rtl-color-bg-skeleton:      #e9ecef; /* skeleton shimmer fill                 */
+
+  /* Borders */
+  --rtl-color-border:           #dee2e6; /* body cell bottom border               */
+  --rtl-color-border-header:    #dee2e6; /* header bottom border (2 px)           */
+
+  /* Text */
+  --rtl-color-text:             #212529; /* default content text                  */
+  --rtl-color-text-muted:       #6c757d; /* empty-state / muted labels            */
+
+  /* Sort icon arrows */
+  --rtl-color-icon-active:      #212529; /* arrow pointing active direction       */
+  --rtl-color-icon-inactive:    #ced4da; /* arrow pointing idle direction         */
+
+  /* Accent — focus rings and active pagination button */
+  --rtl-color-accent:           #0d6efd;
+  --rtl-color-accent-fg:        #ffffff; /* text/icon on top of accent bg         */
+
+  /* Pagination buttons */
+  --rtl-color-btn-bg:           #ffffff;
+  --rtl-color-btn-border:       #dee2e6;
+  --rtl-color-btn-text:         #495057;
+  --rtl-color-btn-hover-bg:     #e9ecef;
+  --rtl-color-btn-hover-border: #adb5bd;
+
+  /* Spacing */
+  --rtl-cell-px:   12px; /* horizontal cell padding */
+  --rtl-cell-py:    8px; /* vertical   cell padding */
+
+  /* Shape */
+  --rtl-radius:    4px; /* buttons, selects, skeleton corners */
+  --rtl-radius-sm: 2px; /* focus-ring border-radius           */
+}
+
+/* ── Explicit dark theme ─────────────────────────────────────────────────── */
+/* Activate: <html data-rtl-theme="dark">  or  <div data-rtl-theme="dark">   */
+[data-rtl-theme="dark"] {
+  --rtl-color-bg-header:        #1e1e2e;
+  --rtl-color-bg-row-hover:     #313244;
+  --rtl-color-bg-skeleton:      #313244;
+  --rtl-color-border:           #45475a;
+  --rtl-color-border-header:    #45475a;
+  --rtl-color-text:             #cdd6f4;
+  --rtl-color-text-muted:       #a6adc8;
+  --rtl-color-icon-active:      #cdd6f4;
+  --rtl-color-icon-inactive:    #585b70;
+  --rtl-color-accent:           #89b4fa;
+  --rtl-color-accent-fg:        #1e1e2e;
+  --rtl-color-btn-bg:           #181825;
+  --rtl-color-btn-border:       #45475a;
+  --rtl-color-btn-text:         #cdd6f4;
+  --rtl-color-btn-hover-bg:     #313244;
+  --rtl-color-btn-hover-border: #585b70;
+}
+
+/* ── System dark preference ──────────────────────────────────────────────── */
+/* Applied automatically when the OS is in dark mode.                         */
+/* Suppressed when the consumer has set data-rtl-theme="light".               */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-rtl-theme="light"]) {
+    --rtl-color-bg-header:        #1e1e2e;
+    --rtl-color-bg-row-hover:     #313244;
+    --rtl-color-bg-skeleton:      #313244;
+    --rtl-color-border:           #45475a;
+    --rtl-color-border-header:    #45475a;
+    --rtl-color-text:             #cdd6f4;
+    --rtl-color-text-muted:       #a6adc8;
+    --rtl-color-icon-active:      #cdd6f4;
+    --rtl-color-icon-inactive:    #585b70;
+    --rtl-color-accent:           #89b4fa;
+    --rtl-color-accent-fg:        #1e1e2e;
+    --rtl-color-btn-bg:           #181825;
+    --rtl-color-btn-border:       #45475a;
+    --rtl-color-btn-text:         #cdd6f4;
+    --rtl-color-btn-hover-bg:     #313244;
+    --rtl-color-btn-hover-border: #585b70;
+  }
+}

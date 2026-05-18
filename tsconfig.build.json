@@ -1,0 +1,24 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+
+    "declaration": true,
+    "declarationDir": "./dist",
+    "emitDeclarationOnly": true,
+
+    "moduleResolution": "node16",
+    "module": "Node16",
+
+    "allowImportingTsExtensions": false
+  },
+  "exclude": [
+    "src/**/*.test.tsx",
+    "src/**/*.test.ts",
+    "src/**/*.spec.tsx",
+    "src/**/*.spec.ts",
+    "vitest.setup.ts",
+    "vitest.config.ts",
+    "example"
+  ]
+}

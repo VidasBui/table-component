@@ -1,0 +1,43 @@
+# ── Source ────────────────────────────────────────────────────────────────────
+src/
+example/
+
+# ── Tests ─────────────────────────────────────────────────────────────────────
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+vitest.setup.ts
+vitest.config.ts
+coverage/
+
+# ── TypeScript config ─────────────────────────────────────────────────────────
+tsconfig*.json
+
+# ── Build tooling ─────────────────────────────────────────────────────────────
+vite.config.ts
+.eslintrc*
+.eslintignore
+.prettierrc*
+.prettierignore
+.editorconfig
+
+# ── Editor / OS artefacts ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── VCS ───────────────────────────────────────────────────────────────────────
+.git/
+.gitignore
+.gitattributes
+
+# ── CI / GitHub ───────────────────────────────────────────────────────────────
+.github/
+.husky/
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.log
+*.tgz
+node_modules/

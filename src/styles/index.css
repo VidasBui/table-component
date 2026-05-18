@@ -1,0 +1,15 @@
+/*
+ * react-table-lib — complete stylesheet
+ * ─────────────────────────────────────────────────────────────────────────────
+ * Import this file when you prefer a static stylesheet over runtime injection:
+ *
+ *   import 'react-table-lib/dist/index.css';
+ *
+ * This is equivalent to the runtime injection that happens automatically when
+ * you import the JS bundle — choose one approach, not both.
+ *
+ * With a bundler (Vite / webpack / Parcel) the CSS is extracted into your
+ * build output.  In a plain <link> scenario, serve dist/index.css directly.
+ */
+@import './vars.css';
+@import './components.css';
